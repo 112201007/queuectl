@@ -1,0 +1,10 @@
+2025-11-14T13:44:04.361Z INFO SharedStateManager initialized
+2025-11-14T13:44:04.361Z INFO Is remote: false
+2025-11-14T13:44:04.361Z INFO Starting Local. Installation path: /home/shreya/snello/snello-flow-frontend
+2025-11-14T13:44:04.361Z INFO [MainProvider] Creating new MainProvider instance...
+2025-11-14T13:44:04.363Z INFO Installation path exists: /home/shreya/snello/snello-flow-frontend
+2025-11-14T13:44:04.364Z INFO Initializing database with URL: file:/home/shreya/snello/snello-flow-frontend/pythagora-core/data/database/pythagora.db
+2025-11-14T13:44:04.366Z INFO Database file exists, skipping prisma generate/push for faster startup
+2025-11-14T13:44:04.366Z INFO Database initialized successfully
+2025-11-14T13:44:04.366Z INFO [Migration] Checking for database migration...
+2025-11-14T13:44:04.433Z INFO [Migration] No migration needed
